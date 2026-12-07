@@ -407,6 +407,22 @@ The <b>GN${gn}</b> flash light covers <b>${gn*fstop/4}</b> m in 400 iso and ${fs
 `);
 }
 /*-------------------------------------------------------------------*/
+function myInterest(){
+var prin = Number(window.prompt("Principle"));
+var inter = Number(window.prompt("Interest"));
+var year = Number(window.prompt("Year"));
+
+function myCompound(prin,inter,year){
+return (prin*(1+inter)**year).toFixed(3);
+}
+
+document.write("The principle & interest & year are " + prin + " and " + inter + " and " + year + ". The Compound interest is " + myCompound(prin,inter,year));
+
+for (var i = 1; i<year+1; i++){
+document.write("The " + i + " year: " + (prin*(1+inter)**i).toFixed(3)+"; The net: " + (prin*(1+inter)**i-prin*(1+inter)**(i-1)).toFixed(3)+"<br>");
+}
+}
+/*-------------------------------------------------------------------*/
 	
 if (greet=="mySch"){
 	mySch();

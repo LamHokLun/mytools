@@ -416,10 +416,10 @@ function myCompound(prin,inter,year){
 return (prin*(1+inter)**year).toFixed(3);
 }
 
-document.write("The principle & interest & year are " + prin + " and " + inter + " and " + year + ". The Compound interest is " + myCompound(prin,inter,year));
+document.write("The principle & interest & year are " + prin + " and " + inter + " and " + year + ". The Compound interest is " + myCompound(prin,inter,year)+"<br>");
 
 for (var i = 1; i<year+1; i++){
-document.write("The " + i + " year: " + (prin*(1+inter)**i).toFixed(3)+"; The net: " + (prin*(1+inter)**i-prin*(1+inter)**(i-1)).toFixed(3)+"<br>");
+document.write("The " + i + " year: " + (prin*(1+inter)**i).toFixed(3)+"; The net: " + (prin*(1+inter)**i-prin*(1+inter)**(i-1)).toFixed(3));
 }
 }
 /*-------------------------------------------------------------------*/
